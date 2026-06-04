@@ -1,0 +1,17 @@
+{
+  "batch_id": "odl3a-batch-smoke-test",
+  "documents": [
+    {
+      "doc_id": "sample_odl1",
+      "input_pdf": "~/.openclaw/workspace/tools/opendataloader-pdf/inputs/sample_odl1_smoke_test.pdf"
+    },
+    {
+      "doc_id": "sample_odl3a_report",
+      "input_pdf": "~/.openclaw/workspace/tools/opendataloader-pdf/inputs/sample_odl3a_report.pdf"
+    },
+    {
+      "doc_id": "sample_odl3a_table_heavy",
+      "input_pdf": "~/.openclaw/workspace/tools/opendataloader-pdf/inputs/sample_odl3a_table_heavy.pdf"
+    }
+  ]
+}

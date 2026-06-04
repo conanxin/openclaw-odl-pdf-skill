@@ -1,0 +1,11 @@
+{
+  "job_id": "example-001",
+  "input_pdf": "/path/to/example.pdf",
+  "output_dir": "~/.openclaw/workspace/outputs/odl-pdf/example-001/",
+  "formats": ["markdown", "json", "html"],
+  "sanitize": false,
+  "use_struct_tree": false,
+  "markdown_page_separator": "%page-number%",
+  "created_by": "odl-pdf skill wrapper (ODL-2)",
+  "note": "This is a reference manifest structure, not an actual run"
+}

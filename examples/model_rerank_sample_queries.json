@@ -1,0 +1,42 @@
+[
+  {
+    "id": "q1",
+    "query": "What is the role of attention in transformer models?",
+    "description": "Attention mechanism in Transformers — should hit attention paper"
+  },
+  {
+    "id": "q2",
+    "query": "How does BERT pre-training work?",
+    "description": "BERT pretraining procedure — BERT paper"
+  },
+  {
+    "id": "q3",
+    "query": "What is masked language modeling?",
+    "description": "MLM objective — BERT paper"
+  },
+  {
+    "id": "q4",
+    "query": "What benchmark results are reported?",
+    "description": "Benchmark evaluation — any doc"
+  },
+  {
+    "id": "q5",
+    "query": "Which tables compare model performance?",
+    "description": "Performance comparison tables — any doc"
+  },
+  {
+    "id": "q6",
+    "query": "What does the ARC Prize report say about benchmark progress?",
+    "description": "ARC benchmark progress — ARC Prize report"
+  },
+  {
+    "id": "q7",
+    "query": "How are transformer architectures structured?",
+    "description": "Transformer architecture — Attention paper"
+  },
+  {
+    "id": "q8",
+    "query": "Which document discusses multi-column scientific paper layout?",
+    "description": "Layout/multi-column — any academic doc"
+  }
+]

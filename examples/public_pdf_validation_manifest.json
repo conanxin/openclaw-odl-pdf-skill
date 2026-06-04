@@ -1,0 +1,29 @@
+{
+  "batch_id": "odl3b-public-pdf-validation",
+  "documents": [
+    {
+      "doc_id": "arc_prize_2024_technical_report",
+      "input_pdf": "<OPENCLAW_WORKSPACE>/tools/opendataloader-pdf/inputs/public/arc_prize_2024_technical_report.pdf",
+      "source_url": "https://arcprize.org/media/arc-prize-2024-technical-report.pdf",
+      "title": "ARC Prize 2024: Technical Report",
+      "expected_type": "report",
+      "description": "ARC-AGI competition technical report with sections, tables, benchmark results"
+    },
+    {
+      "doc_id": "attention_is_all_you_need",
+      "input_pdf": "<OPENCLAW_WORKSPACE>/tools/opendataloader-pdf/inputs/public/attention_is_all_you_need.pdf",
+      "source_url": "https://arxiv.org/pdf/1706.03762",
+      "title": "Attention Is All You Need",
+      "expected_type": "paper",
+      "description": "Transformer paper - classic NLP research paper with equations, tables, references"
+    },
+    {
+      "doc_id": "bert_pre_training",
+      "input_pdf": "<OPENCLAW_WORKSPACE>/tools/opendataloader-pdf/inputs/public/bert_pre_training.pdf",
+      "source_url": "https://arxiv.org/pdf/1810.04805",
+      "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+      "expected_type": "paper",
+      "description": "BERT paper - research paper with tables (ablation studies), multi-section structure"
+    }
+  ]
+}

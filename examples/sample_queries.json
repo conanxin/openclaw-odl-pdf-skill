@@ -1,0 +1,50 @@
+[
+  {
+    "id": "q1",
+    "query": "attention mechanism",
+    "expected_docs": ["attention_is_all_you_need"],
+    "description": "Core Transformer concept — should hit Attention paper"
+  },
+  {
+    "id": "q2",
+    "query": "transformer architecture",
+    "expected_docs": ["attention_is_all_you_need"],
+    "description": "Transformer structure — Attention paper primary"
+  },
+  {
+    "id": "q3",
+    "query": "BERT pre-training",
+    "expected_docs": ["bert_pre_training"],
+    "description": "BERT training procedure — BERT paper"
+  },
+  {
+    "id": "q4",
+    "query": "masked language model",
+    "expected_docs": ["bert_pre_training"],
+    "description": "MLM objective — BERT paper"
+  },
+  {
+    "id": "q5",
+    "query": "ARC Prize",
+    "expected_docs": ["arc_prize_2024_technical_report"],
+    "description": "ARC benchmark — Prize technical report"
+  },
+  {
+    "id": "q6",
+    "query": "benchmark results",
+    "expected_docs": [],
+    "description": "Broad query — any results welcome"
+  },
+  {
+    "id": "q7",
+    "query": "table",
+    "expected_docs": [],
+    "description": "Table extraction test — should hit table elements across docs"
+  },
+  {
+    "id": "q8",
+    "query": "multi-column",
+    "expected_docs": [],
+    "description": "Layout test — might hit multi-column document formatting mentions"
+  }
+]

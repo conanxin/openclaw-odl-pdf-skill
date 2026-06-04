@@ -1,0 +1,59 @@
+[
+  {
+    "id": "q1",
+    "query": "What is the role of attention in transformer models?",
+    "query_type": "definition",
+    "expected_topics": ["attention", "query", "key", "value", "transformer", "self-attention"],
+    "expected_doc": "attention is all you need"
+  },
+  {
+    "id": "q2",
+    "query": "How does BERT pre-training work?",
+    "query_type": "method",
+    "expected_topics": ["BERT", "pre-training", "masked language model", "next sentence prediction", "MLM", "NSP"],
+    "expected_doc": "BERT pre-training"
+  },
+  {
+    "id": "q3",
+    "query": "What is masked language modeling?",
+    "query_type": "definition",
+    "expected_topics": ["masked language model", "MLM", "mask token", "BERT", "pre-training"],
+    "expected_doc": "BERT pre-training"
+  },
+  {
+    "id": "q4",
+    "query": "What benchmark results are reported?",
+    "query_type": "benchmark",
+    "expected_topics": ["benchmark", "GLUE", "SQuAD", "accuracy", "performance", "score"],
+    "expected_doc": "BERT benchmark results"
+  },
+  {
+    "id": "q5",
+    "query": "Which tables compare model performance?",
+    "query_type": "table",
+    "expected_topics": ["table", "performance comparison", "benchmark results", "model comparison"],
+    "expected_doc": "BERT benchmark results",
+    "note": "q5 is known to trigger thinking-only responses from MiniMax-M2.7"
+  },
+  {
+    "id": "q6",
+    "query": "What does the ARC Prize report say about benchmark progress?",
+    "query_type": "benchmark",
+    "expected_topics": ["ARC Prize", "benchmark", "ARC", "reasoning", "challenge"],
+    "expected_doc": "ARC Prize"
+  },
+  {
+    "id": "q7",
+    "query": "How are transformer architectures structured?",
+    "query_type": "architecture",
+    "expected_topics": ["transformer", "architecture", "layer", "feed-forward", "encoder", "decoder"],
+    "expected_doc": "attention is all you need"
+  },
+  {
+    "id": "q8",
+    "query": "Which document discusses multi-column scientific paper layout?",
+    "query_type": "definition",
+    "expected_topics": ["multi-column", "layout", "scientific paper", "format"],
+    "expected_doc": "Any scientific paper"
+  }
+]

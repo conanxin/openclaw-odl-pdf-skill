@@ -1,0 +1,70 @@
+# Byte-compiled / optimized
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment and secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Databases
+*.sqlite
+*.db
+*.sqlite3
+
+# PDF files (never commit real PDFs)
+*.pdf
+
+# Archived outputs
+*.tar.gz
+*.zip
+outputs/
+logs/
+sessions/
+answer_packages/
+exports/
+
+# Retrieval stores
+retrieval_store.sqlite
+retrieval_store.db
+
+# Embeddings
+embeddings.npy
+embeddings.bin
+
+# Model cache
+model-cache/
+
+# OS artifacts
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OpenClaw workspace (private by default)
+# These paths contain user-specific data and should never be committed
+# They are listed here as reminders — they should never appear in source files
+
+# Temporary files
+tmp/
+temp/
+*.tmp
