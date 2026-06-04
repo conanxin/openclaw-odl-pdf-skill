@@ -6,6 +6,14 @@ Parse PDFs → extract chunks with citations → retrieve → synthesize answers
 
 ---
 
+## 中文说明
+
+**简体中文用户请阅读：** [README.zh-CN.md](./README.zh-CN.md)
+
+本项目是一个面向 OpenClaw 的本地 PDF ingestion / citation-grounded QA skill，可将 PDF 解析为 Markdown/JSON/HTML，生成 chunk 与 citation metadata，并支持带页码和 bbox 回链的问答。
+
+---
+
 ## What This Is
 
 `openclaw-odl-pdf-skill` is an OpenClaw agent skill that runs entirely locally. It parses PDFs using the OpenDataLoader PDF toolchain, builds citation-grounded answer packages, and manages persistent multi-turn research sessions.
